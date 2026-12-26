@@ -32,7 +32,7 @@ export default function Layout() {
           </dl>
         </div>
         <div className="wrap footer-legal">
-          <span>Café fictif, projet de portfolio</span>
+          <span>Site fictif, réalisé pour un portfolio. Le café, les prix et les coordonnées sont inventés.</span>
           <Link to="/mentions-legales">Mentions légales</Link>
           <a href="https://pedro-akpaoka.vercel.app">Voir le portfolio</a>
         </div>
