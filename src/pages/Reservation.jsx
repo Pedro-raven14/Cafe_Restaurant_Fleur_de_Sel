@@ -1,6 +1,6 @@
 import { useState } from 'react'
+import Photo from '../components/Photo'
 import { plageDuJour } from '../data'
-import tasse from '../assets/g6.jpg'
 
 const isoLocal = (d) => new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10)
 
@@ -27,7 +27,7 @@ export default function Reservation() {
   return (
     <div className="resa">
       <title>Réserver, Fleur de Sel</title>
-      <img src={tasse} alt="" />
+      <Photo nom="g6" alt="" sizes="(min-width: 761px) 43vw, 100vw" prioritaire />
       <div className="resa-txt">
         <h1>Réservez votre table</h1>
         {recap ? (

@@ -1,9 +1,11 @@
 import { useState } from 'react'
-import { Link, NavLink, Outlet, ScrollRestoration } from 'react-router-dom'
+import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
 import { HORAIRES } from '../data'
+import { useApparition } from '../useApparition'
 
 export default function Layout() {
+  useApparition(useLocation().pathname)
   const [ouvert, setOuvert] = useState(false)
   const fermer = () => setOuvert(false)
   return (
