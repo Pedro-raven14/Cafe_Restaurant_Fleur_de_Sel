@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import Photo from '../components/Photo'
 import Plats from '../components/Plats'
 import { CARTE, HORAIRES, statut } from '../data'
+import { immediat } from '../immediat'
 
 const JOURNEE = [
   { h: '8 h', t: 'Le premier café', d: 'Le pain sort du four, la salle est encore calme.', img: 'g6', alt: 'Deux mains autour d’une tasse rose', c: 'rose' },
@@ -55,7 +56,7 @@ export default function Home() {
             <h2>La carte du moment</h2>
             <div className="onglets" role="group" aria-label="Choisir une rubrique">
               {CARTE.map((c) => (
-                <button key={c.id} aria-pressed={c.id === onglet} onClick={() => setOnglet(c.id)}>{c.titre}</button>
+                <button key={c.id} aria-pressed={c.id === onglet} {...immediat(() => setOnglet(c.id), { tactile: false })}>{c.titre}</button>
               ))}
             </div>
             <p>{rubrique.note}</p>

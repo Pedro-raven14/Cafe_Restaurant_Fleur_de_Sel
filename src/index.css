@@ -8,13 +8,13 @@
   --sauge: #cfdcc9;
   --rose: #f3cfc6;
   --beurre: #f7e6ae;
-  --titre: 'Young Serif', Georgia, serif;
+  --titre: 'Young Serif', 'Young Serif Repli', Georgia, serif;
   --rayon: 1.25rem;
 }
 
 @layer base {
   html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
-  body { background: var(--lait); color: var(--encre); font: 400 1.0625rem/1.6 'Figtree', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  body { background: var(--lait); color: var(--encre); font: 400 1.0625rem/1.6 'Figtree', 'Figtree Repli', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
   h1, h2, h3 { font-family: var(--titre); line-height: 1.08; text-wrap: balance; }
   h1 { font-size: clamp(2.75rem, 6vw, 5rem); }
   h2 { font-size: clamp(2.1rem, 4.2vw, 3.4rem); }
@@ -48,11 +48,12 @@
   .nav a:not(.btn):hover, .nav a.active { text-decoration: underline; text-underline-offset: .4em; text-decoration-thickness: 2px; }
   .nav .btn { padding: .6rem 1.25rem; }
   .burger { display: none; padding: .6rem; margin-right: -.6rem; }
+  button svg { pointer-events: none; }
 
   .hero { display: grid; grid-template-columns: 1fr 1.25fr; min-height: min(calc(100svh - 4.5rem), 48rem); background: var(--sapin); color: #fff; }
   .hero :focus-visible { outline-color: #fff; }
   .photo { display: block; overflow: hidden; background: #dfe5d8; }
-  .photo img { height: 100%; object-position: inherit; }
+  .photo img { height: 100%; object-position: var(--cadrage, 50% 50%); background: var(--cadrage, 50% 50%) / cover no-repeat; }
   .hero > .photo { height: 100%; min-height: 0; background: none; }
   .hero-txt { display: flex; flex-direction: column; justify-content: center; padding: 4rem clamp(1.25rem, 5vw, 5rem) 4rem max(1.25rem, calc((100vw - 78rem) / 2)); }
   .hero h1 { font-size: clamp(3.25rem, 7vw, 6.25rem); line-height: 1; }

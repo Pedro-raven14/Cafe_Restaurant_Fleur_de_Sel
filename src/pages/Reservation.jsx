@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import Photo from '../components/Photo'
 import { plageDuJour } from '../data'
+import { SIZES } from '../sizes'
 
 const isoLocal = (d) => new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10)
 
@@ -27,7 +28,7 @@ export default function Reservation() {
   return (
     <div className="resa">
       <title>Réserver, Fleur de Sel</title>
-      <Photo nom="g6" alt="" sizes="(min-width: 761px) 43vw, 100vw" prioritaire />
+      <Photo nom="g6" alt="" sizes={SIZES.reservation} prioritaire />
       <div className="resa-txt">
         <h1>Réservez votre table</h1>
         {recap ? (

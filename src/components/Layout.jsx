@@ -2,10 +2,13 @@ import { useState } from 'react'
 import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
 import { HORAIRES } from '../data'
+import { immediat } from '../immediat'
 import { useApparition } from '../useApparition'
+import { usePrechargement } from '../usePrechargement'
 
 export default function Layout() {
   useApparition(useLocation().pathname)
+  usePrechargement()
   const [ouvert, setOuvert] = useState(false)
   const fermer = () => setOuvert(false)
   return (
@@ -15,7 +18,7 @@ export default function Layout() {
       <header className="header">
         <div className="wrap header-in">
           <Link to="/" className="logo" onClick={fermer}>Fleur de Sel</Link>
-          <button className="burger" aria-expanded={ouvert} aria-controls="nav" aria-label={ouvert ? 'Fermer le menu' : 'Ouvrir le menu'} onClick={() => setOuvert(!ouvert)}>
+          <button className="burger" aria-expanded={ouvert} aria-controls="nav" aria-label={ouvert ? 'Fermer le menu' : 'Ouvrir le menu'} {...immediat(() => setOuvert((o) => !o))}>
             {ouvert ? <X /> : <Menu />}
           </button>
           <nav id="nav" className={ouvert ? 'nav open' : 'nav'}>

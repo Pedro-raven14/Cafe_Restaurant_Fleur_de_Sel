@@ -12,3 +12,25 @@
   font-display: swap;
   src: url(./assets/fonts/young-serif-400.woff2) format('woff2');
 }
+
+/* Polices de secours, ajustées pour occuper la même place : le texte ne bouge pas quand la vraie arrive. */
+@font-face {
+  font-family: 'Figtree Repli';
+  font-style: normal;
+  font-weight: 400 600;
+  src: local('Arial'), local('ArialMT'), local('Roboto');
+  size-adjust: 99.2%;
+  ascent-override: 95.77%;
+  descent-override: 25.2%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Young Serif Repli';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Georgia'), local('Noto Serif');
+  size-adjust: 112.39%;
+  ascent-override: 93.43%;
+  descent-override: 32.92%;
+  line-gap-override: 0%;
+}
