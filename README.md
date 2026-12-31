@@ -2,7 +2,7 @@
 
 Site vitrine d'un café et brunch à Annecy.
 
-https://sites-vitrines-fleur-de-sel.vercel.app
+https://cafe-restaurant-fleur-de-sel.pages.dev
 
 > Site fictif, réalisé pour mon portfolio.
 
